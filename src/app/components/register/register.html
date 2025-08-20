@@ -1,0 +1,33 @@
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <h2>Register</h2>
+    <div *ngIf="error" class="alert alert-danger">{{ error }}</div>
+    <form (ngSubmit)="register()">
+      <div class="mb-3">
+        <label class="form-label">Roll No</label>
+        <input class="form-control" [(ngModel)]="student.rollNo" name="rollNo" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input class="form-control" [(ngModel)]="student.name" name="name" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" [(ngModel)]="student.email" name="email" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Phone</label>
+        <input class="form-control" [(ngModel)]="student.phone" name="phone">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Course</label>
+        <input class="form-control" [(ngModel)]="student.course" name="course">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" [(ngModel)]="student.password" name="password" required>
+      </div>
+      <button class="btn btn-success">Register</button>
+    </form>
+  </div>
+</div>

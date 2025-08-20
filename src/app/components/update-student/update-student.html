@@ -1,0 +1,38 @@
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <h2>Update Student</h2>
+    <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+
+    <form (ngSubmit)="update()">
+      <div class="mb-3">
+        <label class="form-label">Roll No</label>
+        <input class="form-control" [(ngModel)]="student.rollNo" name="rollNo" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input class="form-control" [(ngModel)]="student.name" name="name" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" [(ngModel)]="student.email" name="email" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Phone</label>
+        <input class="form-control" [(ngModel)]="student.phone" name="phone">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Course</label>
+        <input class="form-control" [(ngModel)]="student.course" name="course">
+      </div>
+      <!-- Optional: allow password change -->
+      <!--
+      <div class="mb-3">
+        <label class="form-label">New Password (optional)</label>
+        <input type="password" class="form-control" [(ngModel)]="student.password" name="password">
+      </div>
+      -->
+      <button class="btn btn-success">Update</button>
+      <a class="btn btn-secondary ms-2" routerLink="/students">Back</a>
+    </form>
+  </div>
+</div>
